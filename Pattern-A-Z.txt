@@ -1,0 +1,300 @@
+name=input("Enter your name :-").upper()
+n=7
+s=(n+1)//2
+for m in name:
+    if m=='A':
+        for i in range(1,n+1):
+            for j in  range(1,2*n):
+                if  i+j==n+1 or j-i==n-1 or (i==s and s<j<(2*n)-s):
+                    print('*',sep='',end=' ')          
+                else:
+                    print(' ',sep='',end=' ')  
+            print()
+        print()
+        print()
+    elif m=='B':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (j==n and i==1)or(i==s and j==n)or(i==n and j==n):
+                    print(' ',sep='',end=' ')
+            
+                elif  j==1 or i==n  or i==1 or i==s  or j==n :
+                    print('*',sep='',end=' ')      
+                else:
+                    print(' ',sep='',end=' ')        
+            print()
+        print()
+        print()
+        
+    elif m=='C':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (j==1 and i==1)or(i==n and j==1):
+                    print(' ',sep='',end=' ')
+            
+                elif  j==1 or i==1 or i==n :
+                    print('*',sep='',end=' ')           
+                else:
+                    print(' ',sep='',end=' ')    
+            print()
+        print()
+        print()
+    elif m=='D':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (j==n and i==1)or(i==n and j==n):
+                    print(' ',sep='',end='')
+            
+                elif  j==1 or i==n  or i==1   or j==n :
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='E':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if j==1 or i== 1 or i==n or (i==s and j<n)   :
+                    print('*',sep='',end=' ')    
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+            print()
+    elif m=='F':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if j==1 or i== 1 or (i==s and j<n)   :
+                    print('*',sep='',end=' ')    
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='G':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (j==1 and i==1)or(i==n and j==1)or (i==n and j==n)or(i==1 and j==n) :
+                    print(' ',sep='',end='')
+            
+                elif  j==1 or i==n or (j==n and i>s) or (i==s and j>=s)or i==1 or (j==n and i==2)  :
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='H':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if j==1 or j== n  or i==s   :
+                    print('*',sep='',end=' ')    
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='I':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (i==1 and 2<j<n-1) or (i== n and 2<j<n-1)  or j==s    :
+                    print('*',sep='',end=' ')    
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='J':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if i==n and j==1:
+                    print(' ',sep='',end='')
+            
+                elif  i==1  or (i== n and j<s)or j==s or (j==1 and i>s)  :
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='K':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if j==s or (j==i and i>s) or ((j+i==n+1 and j>s))    :
+                    print('*',sep='',end=' ')    
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='L':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if j==1 or i==n    :
+                    print('*',sep='',end=' ')    
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='M':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if j==1 or j==n or (i==j and j<=s) or (i+j==n+1 and j>=s)    :
+                    print('*',sep='',end=' ')    
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='N':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if j==1 or j==n or i==j     :
+                    print('*',sep='',end=' ')    
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='O':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (i==1 and j==1)or(j==1 and i==n)or(i==n and j==n)or(i==1 and j==n):
+                    print(' ',sep='',end='')
+            
+                elif  j==1 or j==n or i==1 or i==n   :
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='P':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (i==1 and j==n) or (i==s and j==n):
+                    print(' ',sep='',end='')
+            
+                elif  j==1 or i==1 or i==s or (j==n and i<s)  :
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='Q':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (j==1 and i==1)or(i==n-1 and j==1)or(i==1 and j==n-1):
+                    print(' ',sep='',end='')
+            
+                elif  (j==1 and i<n) or (i==n-1 and j<n) or (j==n-1and i<n)or  (i==1 and j<n)or(i==j and j>=s)  :
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='R':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (i==1 and j==n) or (i==s and j==n):
+                    print(' ',sep='',end='')
+            
+                elif  j==1 or i==1 or i==s or (j==n and i<s)or(i==j and j>s)  :
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='S':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (j==1 and i==1)or(i==s and j==1)or(i==s and j==n)or(i==n and j==n):
+                    print(' ',sep='',end='')
+            
+                elif  i==1 or i==n or i==s or (j==1 and i<=s)or (j==n and i>=s)  :
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='T':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if i==1 or j==s      :
+                    print('*',sep='',end=' ')    
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='U':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (j==1 and i==n)or(i==n and j==n):
+                    print(' ',sep='',end='')
+            
+                elif  j==1 or i==n or j==n  :
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='V':
+        for i in range(1,n+1):
+            for j in  range(1,2*n):
+                if   i==j or i+j==2*n:
+                    print('*',sep='',end=' ')          
+                else:
+                    print(' ',sep='',end=' ')  
+            print()
+        print()
+        print()
+    elif m=='W':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if j==1 or j==n or (i==j and j>=s) or (i+j==n+1 and j<=s):
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='X':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if i==j  or i+j==n+1:
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='Y':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if (i==j and i<=s ) or (i+j==n+1 and i<=s) or (j==s and i>=s):
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    elif m=='Z':
+        for i in range(1,n+1):
+            for j in  range(1,n+1):
+                if i==1 or i==n or i+j==n+1:
+                    print('*',sep='',end=' ')     
+                else:
+                    print(' ',sep='',end=' ')
+            print()
+        print()
+        print()
+    else:
+        print()
+        print()
